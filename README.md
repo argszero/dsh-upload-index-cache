@@ -64,8 +64,16 @@ mutates the array the memo holds.
 ## Install
 
 ```sh
-npm install @argszero/dsh-upload-index-cache@0.1.1
+npm install @argszero/dsh-upload-index-cache@0.1.2
 ```
+
+Installing straight from git works too, from `v0.1.2` on: the compiled `lib/` is committed, so a tag needs no build step and no permission to run one.
+
+```sh
+npm install github:argszero/dsh-upload-index-cache#v0.1.2
+```
+
+Tags before `v0.1.2` have no build in the repository at all, so a git install of one produces a package whose `main` does not exist (`ERR_MODULE_NOT_FOUND`); use the registry for those.
 
 Then mount it. The package ships a bundle patch
 (`dsh.bundle.patch: ./cordis.patch.yml`), so a deployment that follows the
